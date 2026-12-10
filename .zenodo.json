@@ -1,0 +1,37 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "Orthogonal Resonance: Discrete Balance and Continuous Confinement",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "<p>This Ontological Bridge Essay reads two mathematical results as two faces of one principle, orthogonality under constraint: the existence of a weighing matrix W(n,k) for every order n ≤ 144 divisible by four and every weight 0 ≤ k ≤ n, and Pólya's Dirichlet conjecture for all three-dimensional prolate spheroids. Part A is the mathematical floor, and states only what those two papers prove, with their exact scope and formal status. Part B is a philosophical and physical synthesis that reads this discrete balance and this continuous confinement through the physics of waves and the Principle of Sufficient Reason; it is argued, not proved, and none of it follows from the theorems.</p>",
+  "keywords": [
+    "weighing matrices",
+    "Pólya conjecture",
+    "orthogonality",
+    "ontological bridge",
+    "Principle of Sufficient Reason"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/orthogonal-resonance-bridge",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.25026357",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.5281/zenodo.25026359",
+      "relation": "cites"
+    }
+  ]
+}
