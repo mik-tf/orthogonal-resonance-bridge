@@ -2,7 +2,7 @@
 title: "Orthogonal Resonance: Discrete Balance and Continuous Confinement"
 description: "An ontological bridge essay on two proved results: all weighing matrices of order at most 144, and Pólya's Dirichlet conjecture for three-dimensional prolate spheroids."
 author: "Michaël Perreault"
-date: "2026-12-10"
+date: "2026-12-11"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -18,9 +18,11 @@ date_footer: "YYYY-MM-DD"
 header_title: "Orthogonal Resonance: Discrete Balance and Continuous Confinement"
 ---
 
-*Version 1.0.1, 2026-12-10. This text is licensed under CC BY 4.0.*
-
 **Abstract.** This Ontological Bridge Essay reads two mathematical results as two faces of one principle, orthogonality under constraint: the existence of a weighing matrix $W(n,k)$ for every order $n\le 144$ divisible by four and every weight $0\le k\le n$ [W144], and Pólya's Dirichlet conjecture for all three-dimensional prolate spheroids [P3D]. Part A is the mathematical floor, and states only what those two papers prove, with their exact scope and formal status. Part B is a philosophical and physical synthesis that reads this discrete balance and this continuous confinement through the physics of waves and the Principle of Sufficient Reason; it is argued, not proved, and none of it follows from the theorems.
+
+**Keywords.** weighing matrices, Pólya's conjecture, Dirichlet Laplacian, prolate spheroids, orthogonality, ontological mathematics.
+
+*Version 1.0.2, 2026-12-11. Concept DOI: https://doi.org/10.5281/zenodo.25063707. This text is licensed under CC BY 4.0.*
 
 # Introduction {#sec.intro .unnumbered}
 
